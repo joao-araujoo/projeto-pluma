@@ -1,0 +1,89 @@
+# Imagens do single plan (Roboflow) que não entram no pré-treino (montar_dataset_pretreino.py --excluir).
+# Valem para o sorteio com semente 42 do lote roboflow_single_plan, com 200 imagens com pluma e sem as cópias aumentadas.
+# Saem depois do sorteio, sem reposição, por três motivos.
+#
+# 1) Vapor marcado. Sai toda imagem com polígono de steam junto da fumaça, porque não dá para separar vapor de fumaça branca. Saem 39.
+Cam_11_SmokeVideo20250107091948_60_jpg.rf.48a43182ebfcf5b52225ec217ca711c6.jpg   # vapor marcado
+Cam_18_SmokeVideo20241016171748_180_jpg.rf.e9c1b8e368eb2260e3dde053178aa575.jpg   # vapor marcado
+Cam_11_SmokeVideo20241120070956_120_jpg.rf.a9ec8388aa772e566bf3fedede21ccc2.jpg   # vapor marcado
+Cam_11_SmokeVideo20241120074144_120_jpg.rf.4cfe29bb025fa1d43cf2e878c2061609.jpg   # vapor marcado
+Cam_11_SmokeVideo20241120082104_120_jpg.rf.0104773ec200c94f22ced9d0654d84a3.jpg   # vapor marcado
+Cam_11_SmokeVideo20241120082104_180_jpg.rf.de6a5de8e4e3b4bb327da1ad4b2d1611.jpg   # vapor marcado
+Cam_11_SmokeVideo20241120083409_180_jpg.rf.a6c1a56c76063808591c702cae3cb723.jpg   # vapor marcado
+Cam_11_SmokeVideo20241126101748_180_jpg.rf.6427851efe36b82a8c111898e82e741a.jpg   # vapor marcado
+Cam_11_SmokeVideo20241126101748_60_jpg.rf.6b7733f433643e1dbfc5a91e384e5fa9.jpg   # vapor marcado
+Cam_11_SmokeVideo20241126125047_60_jpg.rf.338a397a95b8ac2853a6b4e3ae9dfd11.jpg   # vapor marcado
+Cam_11_SmokeVideo20241126133607_120_jpg.rf.d5888f5276bf88d97ab852377b06c6c1.jpg   # vapor marcado
+Cam_11_SmokeVideo20241127120712_60_jpg.rf.3139522818527b1659162770a91bd386.jpg   # vapor marcado
+Cam_11_SmokeVideo20241129082310_120_jpg.rf.93b6fc3bfdbb9defc84ff4e2c78ccfba.jpg   # vapor marcado
+Cam_11_SmokeVideo20241129082310_60_jpg.rf.017e3f456777e8bd52fa23e77b2d8289.jpg   # vapor marcado
+Cam_11_SmokeVideo20241212134839_120_jpg.rf.f611d68a686085b08b07a7af69b13b0e.jpg   # vapor marcado
+Cam_11_SmokeVideo20241223082910_120_jpg.rf.be616145b8116325a9a58b55478f034b.jpg   # vapor marcado
+Cam_11_SmokeVideo20241223125556_180_jpg.rf.257167c28b1c1ed2dd2256a387dbd660.jpg   # vapor marcado
+Cam_11_SmokeVideo20250108123541_60_jpg.rf.261ece365e47c2941e89b49e54f0ee08.jpg   # vapor marcado
+Cam_15_SmokeVideo20250107085034_60_jpg.rf.c645383e71135ecd255d6cd468589945.jpg   # vapor marcado
+Cam_18_SmokeVideo20240913082225_60_jpg.rf.c62bd26d303ce1de360b9e3223143e91.jpg   # vapor marcado
+Cam_18_SmokeVideo20241001085208_120_jpg.rf.4b5514f5ba46f73d5cc42af77d70bf6f.jpg   # vapor marcado
+Cam_18_SmokeVideo20241016171748_60_jpg.rf.f5d6bbccfac128975104fa2d3139ec7c.jpg   # vapor marcado
+Cam_18_SmokeVideo20241106094438_180_jpg.rf.61522b3d596ab38aa218e5ff513ba580.jpg   # vapor marcado
+Cam_18_SmokeVideo20241112073009_60_jpg.rf.b9ce6da031ded275c70b25fcc30245dc.jpg   # vapor marcado
+Cam_18_SmokeVideo20241112074103_60_jpg.rf.064e6e960583c158fe29cfb5b363f5c2.jpg   # vapor marcado
+Cam_18_SmokeVideo20241217170757_60_jpg.rf.c19f6a23c413a9a7d1e43ffae863c742.jpg   # vapor marcado
+Cam_18_SmokeVideo20241219150824_120_jpg.rf.520fe82f1881a08ef7f28c427d323715.jpg   # vapor marcado
+Cam_18_SmokeVideo20241226080041_60_jpg.rf.34768e120d1f53547417d3adcd4a332a.jpg   # vapor marcado
+Cam_18_SmokeVideo20250106103055_120_jpg.rf.4c51c0385771a982f86e41d4caf689a2.jpg   # vapor marcado
+Cam_20_SmokeVideo20241015150652_60_jpg.rf.93b6df2655db9100eddc27901349530d.jpg   # vapor marcado
+Cam_11_SmokeVideo20241126123937_120_jpg.rf.7bead02d030ebe695eba4fbef6f4048e.jpg   # vapor marcado
+Cam_11_SmokeVideo20241126123937_180_jpg.rf.72ba06059f71d1f9a97c62f113279378.jpg   # vapor marcado
+Cam_11_SmokeVideo20241126124752_180_jpg.rf.352806bc29cfd8eb00e49b8a614f1ed6.jpg   # vapor marcado
+Cam_11_SmokeVideo20241223125556_60_jpg.rf.8b88a6dd3a4398a5bb6e256c84d5d3a3.jpg   # vapor marcado
+Cam_18_SmokeVideo20241021105738_60_jpg.rf.c8f494eb817fec2a61967036ecc6611f.jpg   # vapor marcado
+Cam_18_SmokeVideo20241111082926_180_jpg.rf.00d27e904804b2b3ba819e1c51ca37c1.jpg   # vapor marcado
+Cam_18_SmokeVideo20241111100642_120_jpg.rf.cb154d189848ccb50a6a90f171c60d38.jpg   # vapor marcado
+Cam_18_SmokeVideo20241217170757_300_jpg.rf.eafb4db3c337b063b762c4a82c4df931.jpg   # vapor marcado
+Cam_18_SmokeVideo20241226081308_180_jpg.rf.4dbf4a3d80da026e568157dc7d4119b7.jpg   # vapor marcado
+#
+# 2) Sequência da Cam_12 de 09/07/2024, com quadros esticados e muito comprimidos. Ficam 5, espalhados no tempo (2340, 16440, 30000, 43320 e 56400). Saem 34.
+Cam_12_20240709_2940_jpg.rf.20decbf0f8115f7c82e8eb1e17f6d1d1.jpg   # Cam_12 09/07/2024
+Cam_12_20240709_3300_jpg.rf.c97c3176c2f143669aa6d038f3bdc806.jpg   # Cam_12 09/07/2024
+Cam_12_20240709_4620_jpg.rf.836b39c021bb41c75d1dee647775e9f5.jpg   # Cam_12 09/07/2024
+Cam_12_20240709_5400_jpg.rf.ed8b13908f660e9b3463550d5b08a1f8.jpg   # Cam_12 09/07/2024
+Cam_12_20240709_7740_jpg.rf.e7af38726584b40c72616cbacac3d17c.jpg   # Cam_12 09/07/2024
+Cam_12_20240709_9840_jpg.rf.5112ba14118c267699bcad83d374dfa5.jpg   # Cam_12 09/07/2024
+Cam_12_20240709_11160_jpg.rf.9bcbac1e5e012595d491a07947ec3429.jpg   # Cam_12 09/07/2024
+Cam_12_20240709_13860_jpg.rf.9aa6820abb3b0823c3330034ce578f48.jpg   # Cam_12 09/07/2024
+Cam_12_20240709_14340_jpg.rf.828222101bc9e60d15c7fc3569f61088.jpg   # Cam_12 09/07/2024
+Cam_12_20240709_15120_jpg.rf.13f2a13545684615e31b37849863aef7.jpg   # Cam_12 09/07/2024
+Cam_12_20240709_19140_jpg.rf.28fb0678222b0a6da228406ed6f98e14.jpg   # Cam_12 09/07/2024
+Cam_12_20240709_19260_jpg.rf.d89e3c15621f18e14bd0faef5fbe6f0f.jpg   # Cam_12 09/07/2024
+Cam_12_20240709_19500_jpg.rf.d13160155ad6053fcc2d2da2e6e032d7.jpg   # Cam_12 09/07/2024
+Cam_12_20240709_23640_jpg.rf.08ee71d51c7ae610bbcab516510684cf.jpg   # Cam_12 09/07/2024
+Cam_12_20240709_23760_jpg.rf.a5c2fc3cf3ef4d0ba861871fb1d0704d.jpg   # Cam_12 09/07/2024
+Cam_12_20240709_23820_jpg.rf.b776404f523946a00f4c45378241b239.jpg   # Cam_12 09/07/2024
+Cam_12_20240709_23940_jpg.rf.1d224485fa926a3468e9df14366c6e86.jpg   # Cam_12 09/07/2024
+Cam_12_20240709_24000_jpg.rf.377ef312ace3ebf35986a9f16995b812.jpg   # Cam_12 09/07/2024
+Cam_12_20240709_25380_jpg.rf.4265038b04f8da6db012093289eb7e92.jpg   # Cam_12 09/07/2024
+Cam_12_20240709_25500_jpg.rf.14e1cafd1ee56b3a7d827e0df2b21efc.jpg   # Cam_12 09/07/2024
+Cam_12_20240709_30600_jpg.rf.f75b30fe82064875fab48fe872ba6309.jpg   # Cam_12 09/07/2024
+Cam_12_20240709_32760_jpg.rf.49c45442eb592d64bad58ec6e2c1621f.jpg   # Cam_12 09/07/2024
+Cam_12_20240709_36360_jpg.rf.030f74ca7e6de2ef721e54c3f05f96c2.jpg   # Cam_12 09/07/2024
+Cam_12_20240709_36420_jpg.rf.0cbaff2fdf6310e4fe8392b158cb2e5e.jpg   # Cam_12 09/07/2024
+Cam_12_20240709_36600_jpg.rf.58781ecd744f7af8da06818e8e643249.jpg   # Cam_12 09/07/2024
+Cam_12_20240709_36660_jpg.rf.1d5914a2cbf9e73d5c8b425a62f916ca.jpg   # Cam_12 09/07/2024
+Cam_12_20240709_38940_jpg.rf.249a3c3115cbe8246f3f0f24bbb4b387.jpg   # Cam_12 09/07/2024
+Cam_12_20240709_40620_jpg.rf.155c4850840db2c894f4877652d1787f.jpg   # Cam_12 09/07/2024
+Cam_12_20240709_40980_jpg.rf.1be2f7f572c1c49b300ee2d924749944.jpg   # Cam_12 09/07/2024
+Cam_12_20240709_41280_jpg.rf.1112e05be0cb03e68e299478a6cac5e3.jpg   # Cam_12 09/07/2024
+Cam_12_20240709_49860_jpg.rf.1011524302237afad6ef3574265fd97b.jpg   # Cam_12 09/07/2024
+Cam_12_20240709_51720_jpg.rf.8e71282f0b6912960f44f735b17e0f1c.jpg   # Cam_12 09/07/2024
+Cam_12_20240709_52020_jpg.rf.b9466730edb7d9e3e761538b602a7ef6.jpg   # Cam_12 09/07/2024
+Cam_12_20240709_56100_jpg.rf.a0eeff525a36fc4728823023516725f9.jpg   # Cam_12 09/07/2024
+#
+# 3) Pluma grande sem marcação, pelo mesmo critério de exclusoes_ijmond.txt. As 127 que sobraram foram olhadas uma a uma. Saem 7. O número no comentário é a posição na folha.
+Cam_17_SmokeVideo20241117145653_120_jpg.rf.5f33e01a9472ff2d32beeb1d07d4d044.jpg   # folha 02, posição 37
+Cam_17_SmokeVideo20241117145653_60_jpg.rf.0035fbf434706ead213503fe517da880.jpg   # folha 02, posição 38
+Cam_18_SmokeVideo20240913082225_120_jpg.rf.3f6fd4f47b8fcd0b3f36cf0bba446f7b.jpg   # folha 03, posição 49
+Cam_18_SmokeVideo20241021105716_120_jpg.rf.f58271f5c76196d3e8bc1238684f70bf.jpg   # folha 03, posição 55
+Cam_18_SmokeVideo20250101111044_120_jpg.rf.ce770ca2a8f0772b6f8c3f90680628e7.jpg   # folha 05, posição 92
+Cam_18_SmokeVideo20250101113755_120_jpg.rf.d860fec98240c2ffb9a40f6bf9b57163.jpg   # folha 05, posição 93
+Cam_17_SmokeVideo20241103143252_60_jpg.rf.3cf2619af17af056feae6b22dbb30f1f.jpg   # folha 06, posição 107

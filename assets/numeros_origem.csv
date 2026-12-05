@@ -1,0 +1,24 @@
+numero,valor,gerado_por,regra
+notebooks,2,notebooks/*.ipynb,arquivos .ipynb na pasta
+vídeos públicos,28,"notebooks/00_pretreino_internet.ipynb, no dataset do treino (origem_imagens.csv)",vídeos distintos em arquivo_original (<vídeo>_f000123)
+imagens de treino,1109,"notebooks/00_pretreino_internet.ipynb, no dataset do treino (resumo.json)",chave treino
+imagens de validação,416,"notebooks/00_pretreino_internet.ipynb, no dataset do treino (resumo.json)",chave validacao
+"mAP@0,5 da máscara do modelo final",0.7054,"validação do modelos/pluma_ajustado.pt no dataset do treino, padrão da Ultralytics em 960 px e previsão com conf 0,25 por imagem",validacao_padrao_ultralytics.mascara.mAP50
+"mAP@0,5 da máscara, pré-treino, na validação do pré-treino",0.8276,"notebooks/00_pretreino_internet.ipynb, que valida o modelos/pluma_base.pt (TREINAR = False)",metricas_validacao.mascara_mAP50
+"mAP@0,5 da máscara, modelo final",0.7054,"validação do modelos/pluma_ajustado.pt no dataset do treino, padrão da Ultralytics em 960 px e previsão com conf 0,25 por imagem",validacao_padrao_ultralytics.mascara.mAP50
+"mAP@0,5:0,95 da máscara, modelo final",0.3708,"validação do modelos/pluma_ajustado.pt no dataset do treino, padrão da Ultralytics em 960 px e previsão com conf 0,25 por imagem",validacao_padrao_ultralytics.mascara.mAP50_95
+"Quadros com pluma em que a máscara acertou (IoU ≥ 0,5)",0.693,"validação do modelos/pluma_ajustado.pt no dataset do treino, padrão da Ultralytics em 960 px e previsão com conf 0,25 por imagem",total.revocacao_iou_maior_ou_igual_050
+"Plumas pequenas (menos de 0,5% do quadro) acertadas",0.8,"validação do modelos/pluma_ajustado.pt no dataset do treino, padrão da Ultralytics em 960 px e previsão com conf 0,25 por imagem",total.pequenas_revocacao_iou_maior_ou_igual_050
+Plumas pequenas com alguma parte marcada,0.9,"validação do modelos/pluma_ajustado.pt no dataset do treino, padrão da Ultralytics em 960 px e previsão com conf 0,25 por imagem",total.pequenas_deteccao_iou_maior_que_0
+Quadros sem pluma com alarme falso,48.0,"validação do modelos/pluma_ajustado.pt no dataset do treino, padrão da Ultralytics em 960 px e previsão com conf 0,25 por imagem",total.sem_pluma_com_deteccao
+"Câmeras fixas do IJmond, quadros com pluma",78,"validação do modelos/pluma_ajustado.pt no dataset do treino, padrão da Ultralytics em 960 px e previsão com conf 0,25 por imagem","família ijmond, quadros_com_pluma"
+"Câmeras fixas do IJmond, marcou alguma parte",0.9103,"validação do modelos/pluma_ajustado.pt no dataset do treino, padrão da Ultralytics em 960 px e previsão com conf 0,25 por imagem","família ijmond, deteccao_iou_maior_que_0"
+"Câmeras fixas do IJmond, acertou",0.8077,"validação do modelos/pluma_ajustado.pt no dataset do treino, padrão da Ultralytics em 960 px e previsão com conf 0,25 por imagem","família ijmond, revocacao_iou_maior_ou_igual_050"
+"Fábrica à noite, vídeos de Cheng no Pexels, quadros com pluma",65,"validação do modelos/pluma_ajustado.pt no dataset do treino, padrão da Ultralytics em 960 px e previsão com conf 0,25 por imagem","família cheng_japao_noite, quadros_com_pluma"
+"Fábrica à noite, vídeos de Cheng no Pexels, marcou alguma parte",0.6462,"validação do modelos/pluma_ajustado.pt no dataset do treino, padrão da Ultralytics em 960 px e previsão com conf 0,25 por imagem","família cheng_japao_noite, deteccao_iou_maior_que_0"
+"Fábrica à noite, vídeos de Cheng no Pexels, acertou",0.5077,"validação do modelos/pluma_ajustado.pt no dataset do treino, padrão da Ultralytics em 960 px e previsão com conf 0,25 por imagem","família cheng_japao_noite, revocacao_iou_maior_ou_igual_050"
+"Fábrica à noite, vídeo de TP Motion no Pexels, quadros com pluma",25,"validação do modelos/pluma_ajustado.pt no dataset do treino, padrão da Ultralytics em 960 px e previsão com conf 0,25 por imagem","família tpmotion_austria, quadros_com_pluma"
+"Fábrica à noite, vídeo de TP Motion no Pexels, marcou alguma parte",0.84,"validação do modelos/pluma_ajustado.pt no dataset do treino, padrão da Ultralytics em 960 px e previsão com conf 0,25 por imagem","família tpmotion_austria, deteccao_iou_maior_que_0"
+"Fábrica à noite, vídeo de TP Motion no Pexels, acertou",0.68,"validação do modelos/pluma_ajustado.pt no dataset do treino, padrão da Ultralytics em 960 px e previsão com conf 0,25 por imagem","família tpmotion_austria, revocacao_iou_maior_ou_igual_050"
+alarmes falsos no grupo N04,23,"validação do modelos/pluma_ajustado.pt no dataset do treino, padrão da Ultralytics em 960 px e previsão com conf 0,25 por imagem","família N04, sem_pluma_com_deteccao de 23"
+alarmes falsos no grupo anhaliuk_torres,25,"validação do modelos/pluma_ajustado.pt no dataset do treino, padrão da Ultralytics em 960 px e previsão com conf 0,25 por imagem","família anhaliuk_torres, sem_pluma_com_deteccao de 43"

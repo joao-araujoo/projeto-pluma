@@ -1,0 +1,28 @@
+# vídeos (os da internet entram como link)
+*.mp4
+*.mov
+*.avi
+*.mkv
+videos/
+videos_demo/
+
+# dados e datasets
+dados_publicos/
+dataset_*/
+quadros/
+anotacoes/
+resultados/
+experimentos/
+*.nc
+*.zip
+*.tar.gz
+
+# modelos: só os dois de modelos/ entram
+*.pt
+*.pth
+!/modelos/pluma_base.pt
+!/modelos/pluma_ajustado.pt
+
+# Python e Jupyter
+__pycache__/
+.ipynb_checkpoints/

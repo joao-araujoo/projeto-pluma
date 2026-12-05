@@ -1,0 +1,4 @@
+papel,imagem,familia,grupo,arquivo_original,tem_pluma,iou,fracao_marcada,regra,modelo,sha256_modelo,conf,imgsz
+dia,A_ijmond_00081.jpg,ijmond,A:kooks_2__2024-05-11,ijmond_00081.jpg,True,0.7153658536585366,0.004275308641975308,IoU mais perto da mediana da família (0.72 em 78 imagens com pluma),pluma_ajustado.pt,dcbbc907821cb15655dbb2a4e74b14046268298bade034e01c741eaf442f5851,0.25,960
+noite,CD_pexels_17951653_f000000.jpg,cheng_japao_noite,CD:cheng_japao_noite,pexels_17951653_f000000.jpg,True,0.5056599533720962,0.008717206790123456,IoU mais perto da mediana da família (0.51 em 65 imagens com pluma),pluma_ajustado.pt,dcbbc907821cb15655dbb2a4e74b14046268298bade034e01c741eaf442f5851,0.25,960
+vapor,CD_pexels_15536876_f000120.jpg,anhaliuk_torres,CD:anhaliuk_torres,pexels_15536876_f000120.jpg,False,,0.06088155864197531,mediana da fração marcada entre 25 imagens sem pluma com detecção,pluma_ajustado.pt,dcbbc907821cb15655dbb2a4e74b14046268298bade034e01c741eaf442f5851,0.25,960
