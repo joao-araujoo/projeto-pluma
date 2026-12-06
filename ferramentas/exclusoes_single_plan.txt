@@ -79,7 +79,7 @@ Cam_12_20240709_51720_jpg.rf.8e71282f0b6912960f44f735b17e0f1c.jpg   # Cam_12 09/
 Cam_12_20240709_52020_jpg.rf.b9466730edb7d9e3e761538b602a7ef6.jpg   # Cam_12 09/07/2024
 Cam_12_20240709_56100_jpg.rf.a0eeff525a36fc4728823023516725f9.jpg   # Cam_12 09/07/2024
 #
-# 3) Pluma grande sem marcação, pelo mesmo critério de exclusoes_ijmond.txt. As 127 que sobraram foram olhadas uma a uma. Saem 7. O número no comentário é a posição na folha.
+# 3) Pluma grande sem marcação, pelo mesmo critério de exclusoes_ijmond.txt. As 127 que sobraram foram olhadas em 30/11/2026. Saem 7. O número no comentário é a posição na folha.
 Cam_17_SmokeVideo20241117145653_120_jpg.rf.5f33e01a9472ff2d32beeb1d07d4d044.jpg   # folha 02, posição 37
 Cam_17_SmokeVideo20241117145653_60_jpg.rf.0035fbf434706ead213503fe517da880.jpg   # folha 02, posição 38
 Cam_18_SmokeVideo20240913082225_120_jpg.rf.3f6fd4f47b8fcd0b3f36cf0bba446f7b.jpg   # folha 03, posição 49

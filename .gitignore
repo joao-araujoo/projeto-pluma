@@ -1,4 +1,4 @@
-# vídeos (os da internet entram como link)
+# vídeos (o R01 fica no Drive; os da internet entram como link)
 *.mp4
 *.mov
 *.avi
@@ -11,6 +11,8 @@ dados_publicos/
 dataset_*/
 quadros/
 anotacoes/
+era5/
+csv_era5/
 resultados/
 experimentos/
 *.nc

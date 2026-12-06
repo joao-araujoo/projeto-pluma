@@ -80,7 +80,7 @@ def grupo_de(nome, agrupamento="sequencia"):
 
 
 def mascara_para_poligonos(m, fracao_min=0.01):
-    # contornos externos, sem pedaços menores que 1% da área
+    # contornos externos, sem pedaços menores que 1% da área, como no notebook 02
     cnts, _ = cv2.findContours(m.astype(np.uint8), cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
     total = max(int(m.sum()), 1)
     saida = []

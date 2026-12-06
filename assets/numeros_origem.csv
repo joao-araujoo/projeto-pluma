@@ -1,9 +1,40 @@
 numero,valor,gerado_por,regra
-notebooks,2,notebooks/*.ipynb,arquivos .ipynb na pasta
+notebooks,8,notebooks/*.ipynb,arquivos .ipynb na pasta
 vídeos públicos,28,"notebooks/00_pretreino_internet.ipynb, no dataset do treino (origem_imagens.csv)",vídeos distintos em arquivo_original (<vídeo>_f000123)
 imagens de treino,1109,"notebooks/00_pretreino_internet.ipynb, no dataset do treino (resumo.json)",chave treino
 imagens de validação,416,"notebooks/00_pretreino_internet.ipynb, no dataset do treino (resumo.json)",chave validacao
-"mAP@0,5 da máscara do modelo final",0.7054,"validação do modelos/pluma_ajustado.pt no dataset do treino, padrão da Ultralytics em 960 px e previsão com conf 0,25 por imagem",validacao_padrao_ultralytics.mascara.mAP50
+quadros do meu vídeo com máscara do SAM,83,"notebooks/03_yolo_segmentacao.ipynb, que grava resultados/metricas_quadros.csv com as máscaras do 02","linhas do R01 com area_px > 0, fonte_mascara validada"
+Área (% do quadro),0.173 (0.132 a 0.2063),"notebooks/03_yolo_segmentacao.ipynb, que grava resultados/metricas_quadros.csv com as máscaras do 02","mediana, mínimo e máximo de area_percentual"
+Comprimento (m),31.5 (24.95 a 36.32),"notebooks/03_yolo_segmentacao.ipynb, que grava resultados/metricas_quadros.csv com as máscaras do 02","mediana, mínimo e máximo de comprimento_m"
+Largura (m),8.982 (7.654 a 10.6),"notebooks/03_yolo_segmentacao.ipynb, que grava resultados/metricas_quadros.csv com as máscaras do 02","mediana, mínimo e máximo de largura_m"
+Inclinação (°),74.06 (71.4 a 76.43),"notebooks/03_yolo_segmentacao.ipynb, que grava resultados/metricas_quadros.csv com as máscaras do 02","mediana, mínimo e máximo de inclinacao_graus"
+IoU entre quadros seguidos,0.9342,"notebooks/03_yolo_segmentacao.ipynb, que grava resultados/resumo_temporal.csv com as máscaras do 02",iou_mascara_anterior_mediano
+Variação da área entre quadros seguidos (%),2.3429,"notebooks/03_yolo_segmentacao.ipynb, que grava resultados/resumo_temporal.csv com as máscaras do 02",var_area_mediana × 100
+largura da pluma na imagem (px),58.0,"notebooks/03_yolo_segmentacao.ipynb, que grava resultados/metricas_quadros.csv com as máscaras do 02",mediana de largura_aparente_px nos quadros com máscara do SAM
+altura da pluma na imagem (px),21.0,"notebooks/03_yolo_segmentacao.ipynb, que grava resultados/metricas_quadros.csv com as máscaras do 02",mediana de altura_aparente_px nos quadros com máscara do SAM
+pior IoU entre quadros seguidos,0.8315,"notebooks/03_yolo_segmentacao.ipynb, que grava resultados/deslocamentos.csv com as máscaras do 02",mínimo de iou_mascara_anterior
+deslocamento do centroide entre quadros seguidos (px),0.4163,"notebooks/03_yolo_segmentacao.ipynb, que grava resultados/deslocamentos.csv com as máscaras do 02",mediana de distancia_centros_px
+mudança da orientação entre quadros seguidos (°),0.4406,"notebooks/03_yolo_segmentacao.ipynb, que grava resultados/metricas_quadros.csv com as máscaras do 02",mediana de |diferença de orientacao_graus| entre quadros seguidos com máscara do SAM
+altura suposta da chaminé (m),25.0,modelos_ficha/ficha_R01.csv,altura_chamine_m
+IoU do modelo final na imagem de validação (dia),0.7154,ferramentas/validacao_final_imagens.csv (o ferramentas/figura_validacao_final.py imprime o mesmo IoU),"coluna iou, papel dia"
+IoU do modelo final na imagem de validação (noite),0.5057,ferramentas/validacao_final_imagens.csv (o ferramentas/figura_validacao_final.py imprime o mesmo IoU),"coluna iou, papel noite"
+quadros testados em cada versão da super-resolução,40,"notebooks/03_yolo_segmentacao.ipynb, que grava resultados/super_resolucao/por_imagem.csv com as máscaras do 02",linhas por versao
+quadros da super-resolução em que o YOLO marcou a pluma,0,"notebooks/03_yolo_segmentacao.ipynb, que grava resultados/super_resolucao/por_imagem.csv com as máscaras do 02","detectou = True, nas três versões"
+quadros do meu vídeo no teste do YOLO,83,"notebooks/03_yolo_segmentacao.ipynb, que grava resultados/teste_por_quadro.csv com as máscaras do 02","linhas do teste, todas com máscara do SAM"
+quadros do meu vídeo em que o YOLO marcou a pluma,0,"notebooks/03_yolo_segmentacao.ipynb, que grava resultados/teste_por_quadro.csv com as máscaras do 02",quadros com deteccoes > 0
+confiança mínima do YOLO no teste,0.25,"notebooks/03_yolo_segmentacao.ipynb, que grava resultados/teste_metricas.json com as máscaras do 02",chave conf
+mAP50 da máscara no teste do meu vídeo,0.0,"notebooks/03_yolo_segmentacao.ipynb, que grava resultados/teste_metricas.json com as máscaras do 02",chave mascara_mAP50
+níveis do ERA5 comparados com a inclinação,5,"notebooks/04_era5_vento.ipynb, que grava resultados/vento_x_imagem.csv",linhas do R01
+níveis com o vento projetado para a direita da imagem,5,"notebooks/04_era5_vento.ipynb, que grava resultados/vento_x_imagem.csv",sinal de w_imagem_ms (o valor não entra aqui)
+"concordância com o lado da inclinação, menor entre os níveis (%)",100.0,"notebooks/04_era5_vento.ipynb, que grava resultados/vento_x_imagem.csv",mínimo de concorda_inclinacao_pct
+quadros avaliados em cada nível,83,"notebooks/04_era5_vento.ipynb, que grava resultados/vento_x_imagem.csv",mínimo de avaliados_inclinacao
+células da malha,25804,"notebooks/05_openfoam_paraview.ipynb, que grava resultados/openfoam/<caso>/parametros_simulacao.json",celulas
+fim do domínio depois da chaminé (m),175.0,"notebooks/05_openfoam_paraview.ipynb, que grava resultados/openfoam/<caso>/parametros_simulacao.json",x_max
+iterações do simpleFoam até convergir,171,"notebooks/05_openfoam_paraview.ipynb, que grava resultados/openfoam/<caso>/parametros_simulacao.json",iteracoes_vento
+"IoU da pluma média com a simulada, D 0,5 e C* 0,05",0.0612,"notebooks/06_comparacao.ipynb, que grava resultados/openfoam/<caso>/sensibilidade_D_iou.csv e resultados/veredito.json","IoU_limiar_fixo na linha D_m2s 0,5"
+"área da pluma simulada, D 0,5 e C* 0,05 (m²)",3349.4906,"notebooks/06_comparacao.ipynb, que grava resultados/openfoam/<caso>/sensibilidade_D_iou.csv e resultados/veredito.json","area_sim_m2 na linha D_m2s 0,5"
+área da pluma média observada (m²),206.5804,"notebooks/06_comparacao.ipynb, que grava resultados/openfoam/<caso>/sensibilidade_D_iou.csv e resultados/veredito.json",area_obs_m2
+resposta da P6 pelo Quadro 5 (1 = não compatível),1.0,"notebooks/06_comparacao.ipynb, que grava resultados/openfoam/<caso>/sensibilidade_D_iou.csv e resultados/veredito.json",por_video.R01.veredito
 "mAP@0,5 da máscara, pré-treino, na validação do pré-treino",0.8276,"notebooks/00_pretreino_internet.ipynb, que valida o modelos/pluma_base.pt (TREINAR = False)",metricas_validacao.mascara_mAP50
 "mAP@0,5 da máscara, modelo final",0.7054,"validação do modelos/pluma_ajustado.pt no dataset do treino, padrão da Ultralytics em 960 px e previsão com conf 0,25 por imagem",validacao_padrao_ultralytics.mascara.mAP50
 "mAP@0,5:0,95 da máscara, modelo final",0.3708,"validação do modelos/pluma_ajustado.pt no dataset do treino, padrão da Ultralytics em 960 px e previsão com conf 0,25 por imagem",validacao_padrao_ultralytics.mascara.mAP50_95

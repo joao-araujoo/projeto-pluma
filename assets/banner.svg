@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Projeto da Pluma · segmentação de pluma com YOLO · Modelagem Computacional · Unifesp ICT São José dos Campos · João Pedro Araujo Costa">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Projeto da Pluma · detecção e análise de pluma em vídeo · Modelagem Computacional · Unifesp ICT · João Pedro Araujo Costa">
   <defs>
     <linearGradient id="ceu" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b1730"/>
@@ -39,13 +39,20 @@
 
     <!-- fórmulas de fundo -->
     <g font-family="Consolas, 'DejaVu Sans Mono', monospace" fill="#c9d6f5" fill-opacity="0.16" font-size="17">
-      <text x="520" y="40">mAP@0,5 · IoU ≥ 0,5</text>
+      <text x="520" y="40">∂C/∂t + u·∇C = D∇²C</text>
       <text x="470" y="322">IoU = |A ∩ B| / |A ∪ B|</text>
-      <text x="600" y="236">YOLO26n-seg · 960 px</text>
+      <text x="548" y="236">Δcₜ = cₜ₊₁ − cₜ</text>
     </g>
 
+    <!-- vento do ERA5 -->
+    <g stroke="#4fd1c5" stroke-width="2.2" stroke-linecap="round" marker-end="url(#seta)">
+      <line x1="730" y1="104" x2="806" y2="98"/>
+      <line x1="730" y1="128" x2="794" y2="123"/>
+      <line x1="730" y1="152" x2="782" y2="148"/>
+    </g>
+    <text x="730" y="86" fill="#4fd1c5" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="15">u, v · ERA5</text>
 
-    <!-- pluma em baforadas -->
+    <!-- pluma em baforadas, inclinada pelo vento -->
     <g fill="url(#baforada)" filter="url(#suave)">
       <circle cx="1140" cy="86" r="38" opacity="0.2"/>
       <circle cx="1116" cy="88" r="36" opacity="0.26"/>
@@ -63,7 +70,7 @@
       <circle cx="878" cy="150" r="8" opacity="1"/>
     </g>
 
-    <!-- contorno da máscara -->
+    <!-- contorno da máscara (SAM) -->
     <path d="M866 156 C874 136 892 118 918 104 C950 86 990 72 1036 64 C1080 56 1130 48 1176 46 L1180 128 C1150 132 1100 130 1060 128 C1020 127 990 130 962 136 C930 143 904 154 886 164 Z"
           fill="#ffd166" fill-opacity="0.08" stroke="#ffd166" stroke-width="2" stroke-dasharray="7 5" stroke-linejoin="round"/>
 
@@ -72,6 +79,11 @@
     <rect x="846" y="14" width="66" height="21" fill="#7aa2ff" fill-opacity="0.9"/>
     <text x="855" y="30" fill="#0b1730" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700">pluma</text>
 
+    <!-- deslocamento do centroide entre dois quadros -->
+    <circle cx="960" cy="112" r="4.5" fill="#ffffff"/>
+    <line x1="964" y1="111" x2="1022" y2="101" stroke="#ffffff" stroke-width="2" marker-end="url(#seta_c)"/>
+    <circle cx="1028" cy="100" r="4.5" fill="#ffffff"/>
+    <text x="976" y="92" fill="#ffffff" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="15">Δcₜ</text>
 
     <!-- silhueta industrial e chaminé -->
     <path d="M700 340 L700 286 L742 286 L742 270 L790 270 L790 292 L828 292 L828 262 L842 262 L842 252 L896 252 L896 276 L940 276 L940 258 L996 258 L996 284 L1030 284 L1030 266 L1076 266 L1076 290 L1112 290 L1112 272 L1160 272 L1160 294 L1200 294 L1200 340 Z" fill="#081224"/>
@@ -91,15 +103,15 @@
 
     <!-- título -->
     <text x="60" y="122" fill="#ffffff" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="700">Projeto da Pluma</text>
-    <text x="62" y="166" fill="#4fd1c5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="600">Segmentação de pluma com YOLO</text>
-    <text x="62" y="204" fill="#c9d6f5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21">Modelagem Computacional · Unifesp ICT São José dos Campos · 2026</text>
+    <text x="62" y="166" fill="#4fd1c5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="600">Detecção e análise de pluma em vídeo</text>
+    <text x="62" y="204" fill="#c9d6f5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21">Modelagem Computacional · Unifesp ICT · 2026</text>
     <text x="62" y="236" fill="#c9d6f5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21">João Pedro Araujo Costa</text>
 
     <g font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="16">
-      <rect x="60" y="262" width="372" height="34" rx="17" fill="#ffffff" fill-opacity="0.08" stroke="#4fd1c5" stroke-opacity="0.6"/>
-      <text x="78" y="285" fill="#e6edff">imagens públicas → YOLO → máscara</text>
-      <rect x="444" y="262" width="140" height="34" rx="17" fill="#ffffff" fill-opacity="0.08" stroke="#7aa2ff" stroke-opacity="0.6"/>
-      <text x="462" y="285" fill="#e6edff">2 notebooks</text>
+      <rect x="60" y="262" width="392" height="34" rx="17" fill="#ffffff" fill-opacity="0.08" stroke="#4fd1c5" stroke-opacity="0.6"/>
+      <text x="78" y="285" fill="#e6edff">vídeo → SAM e YOLO → ERA5 → OpenFOAM</text>
+      <rect x="464" y="262" width="140" height="34" rx="17" fill="#ffffff" fill-opacity="0.08" stroke="#7aa2ff" stroke-opacity="0.6"/>
+      <text x="482" y="285" fill="#e6edff">8 notebooks</text>
     </g>
   </g>
 </svg>
